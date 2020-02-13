@@ -8,7 +8,7 @@ D2Solo blocks matchmaking in Destiny 2 by blocking certain networking ports the 
 Maybe! I got the idea from this script in a [Reddit post](https://www.reddit.com/r/DestinyTheGame/comments/edn97u/pc_how_to_load_into_edz_by_yourself/) that does the same thing. I found I was using it often enough that I figured it would be worth writing an application to have quicker access to toggle matchmaking.
 
 #### Why does this require administrator permissions?
-To block the matchmaking ports, D2Solo creates firewall rules that block incoming and outgoing traffic through them; Windows requires administrator permissions to do this for security reasons. If you're not comfortable with handing over admin, you can do the same thing with the script linked above.
+To block the matchmaking ports, D2Solo creates firewall rules that block incoming and outgoing traffic through them; Windows requires administrator permissions to do this for security reasons. If you're not comfortable with handing over admin, you can do the same thing as this program with the script linked above (still requires administrator permissions, but easier to see what's going on).
 
 
 
