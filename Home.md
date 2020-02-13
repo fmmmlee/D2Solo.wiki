@@ -2,6 +2,8 @@
 #### How does this work?
 D2Solo blocks matchmaking in Destiny 2 by blocking certain networking ports the game uses to connect you with other players.
 
+#### [[What is this tool for? | Potential Uses]]
+
 #### Haven't I seen something like this before?
 Maybe! I got the idea from this script in a [Reddit post](https://www.reddit.com/r/DestinyTheGame/comments/edn97u/pc_how_to_load_into_edz_by_yourself/) that does the same thing. I found I was using it often enough that I figured it would be worth writing an application to have quicker access to toggle matchmaking.
 
@@ -14,7 +16,7 @@ To block the matchmaking ports, D2Solo creates firewall rules that block incomin
 
 ## Installation
 
-Make sure your system meets the [[requirements|requirements]].
+Make sure your system meets the [[requirements|Requirements]].
 
 Steps:
 - Download the [latest stable release](https://github.com/fmmmlee/D2Solo/releases)
