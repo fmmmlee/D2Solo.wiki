@@ -22,6 +22,21 @@ Steps:
 - Download the [latest stable release](https://github.com/fmmmlee/D2Solo/releases)
 - Extract the zip file to any location you like
 - Run "D2Solo.exe"
-- Hide and show the window using ```Ctrl+F10```. You can make the window smaller using the button to the left of the red close button.
+- Hide and show the window using ```Ctrl+F10```. You can make the window smaller but keep it visible using the button to the left of the red close button. It shrinks/expands the window; the color is based on the mode - green indicates matchmaking is allowed and yellow indicates that solo mode is enabled.
 
 I recommend hiding the window during gameplay, as otherwise it's possible to have your cursor move into it while moving the camera, which can trip you up.
+
+## Troubleshooting
+
+If you forgot to close the program before shutting off your PC or something, the firewall rules will still be enabled so matchmaking won't work. Right click Powershell -> "run as Administrator" and then use the commands:
+
+```
+Remove-NetFirewallRule -DisplayName D2Solo-OutboundTCP
+Remove-NetFirewallRule -DisplayName D2Solo-OutBoundUDP
+Remove-NetFirewallRule -DisplayName D2Solo-InboundTCP
+Remove-NetFirewallRule -DisplayName D2Solo-InBoundUDP
+```
+
+This will remove the firewall rules and allow matchmaking to behave normally, and you can once again use D2Solo to control it.
+
+Ideally, you should never have to do this, since D2Solo handles this by itself --- this is just in case you forgot to close it and then shut off your computer or killed the process in Task Manager by accident.
