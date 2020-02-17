@@ -24,6 +24,8 @@ Steps:
 - Run "D2Solo.exe"
 - Hide and show the window using ```Ctrl+F10```. You can make the window smaller but keep it visible using the button to the left of the red close button. It shrinks/expands the window; the color is based on the mode - green indicates matchmaking is allowed and yellow indicates that solo mode is enabled.
 
+- Don't worry if you had solo mode enabled and then closed D2Solo using the red button; solo mode is automatically turned off when closing the application that way.
+
 I recommend hiding the window during gameplay, as otherwise it's possible to have your cursor move into it while moving the camera, which can trip you up.
 
 ## Troubleshooting
